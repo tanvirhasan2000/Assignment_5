@@ -34,6 +34,7 @@ export default function StackPanel({ stack, onRemove, onRemoveAll }: StackPanelP
                   <p className="truncate text-sm font-semibold">{tech.name}</p>
                   <p className="text-[10px] text-slate-400">{tech.category}</p>
                 </div>
+                
                 <button
                   type="button"
                   onClick={() => onRemove(tech)}

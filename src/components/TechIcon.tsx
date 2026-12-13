@@ -11,7 +11,8 @@ export default function TechIcon({ src, name, className = "h-8 w-8" }: TechIconP
   if (failed) {
     return (
       <span
-        className={`grid place-items-center rounded-lg bg-slate-100 text-sm font-bold text-slate-500 ${className}`}
+        className={`grid place-items-center rounded-lg bg-slate-100 text-sm font-bold text-slate-500
+           ${className}`}
         aria-hidden="true"
       >
         {name.charAt(0)}

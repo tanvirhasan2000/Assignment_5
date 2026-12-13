@@ -7,6 +7,7 @@ export default function Logo({ collapseName = false }: LogoProps) {
       <span className="grid h-8 w-8 place-items-center rounded-lg bg-brand-gradient text-xs font-bold text-white">
         DS
       </span>
+      
       <span
         className={`text-xl font-bold tracking-tight ${collapseName ? "hidden min-[400px]:inline" : ""}`}
       >

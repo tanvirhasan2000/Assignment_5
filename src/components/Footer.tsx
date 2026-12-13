@@ -26,7 +26,6 @@ export default function Footer() {
               ))}
             </div>
           </div>
-
           {linkGroups.map(({ title, links }) => (
             <div key={title}>
               <h4 className="text-sm font-bold uppercase tracking-wide">{title}</h4>

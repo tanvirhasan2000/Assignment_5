@@ -1,5 +1,6 @@
 import bannerImage from "../assets/banner-stack.png";
 
+
 export default function Banner() {
   return (
     <section id="home" className="scroll-mt-16">
@@ -21,6 +22,7 @@ export default function Banner() {
 
               Explore Technologies
             </a>
+            
             <a
               href="#about"
               className="rounded-md border border-slate-200 px-8 py-3 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-50"

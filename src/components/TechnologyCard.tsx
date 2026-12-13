@@ -44,7 +44,9 @@ export default function TechnologyCard({ technology, isAdded, onAdd }: Technolog
       <p className="mt-1 text-sm leading-relaxed text-slate-500">{description}</p>
 
       <div className="mt-auto pt-4">
-        <div className="flex items-center justify-between gap-2 border-t border-slate-100 pt-3 text-xs">
+        <div className="flex items-center
+         justify-between gap-2 border-t 
+         border-slate-100 pt-3 text-xs">
           <span className="rounded bg-slate-100 px-2 py-1 font-medium text-slate-600">
             {category}
           </span>
