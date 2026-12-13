@@ -50,7 +50,6 @@ export default function App() {
             <div className="order-first lg:sticky lg:top-24 lg:order-last">
               <StackPanel stack={stack} onRemove={handleRemove} onRemoveAll={handleRemoveAll} />
             </div>
-
             {loading ? (
               <div className="flex items-center justify-center gap-3 py-20 text-slate-500">
                 <span className="loading loading-spinner loading-md" />

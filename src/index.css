@@ -9,7 +9,6 @@
 :root {
   --brand-gradient: linear-gradient(90deg, #f97316 0%, #e11d74 50%, #9333ea 100%);
 }
-
 @utility bg-brand-gradient {
   background-image: var(--brand-gradient);
 }
