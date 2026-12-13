@@ -5,7 +5,7 @@ export default function Banner() {
     <section id="home" className="scroll-mt-16">
       <div className="mx-auto grid max-w-7xl items-center gap-8 px-4 py-14 sm:px-6 md:py-20 lg:grid-cols-2 lg:px-8 lg:py-28">
         <div>
-          <h1 className="text-4xl font-extrabold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
+          <h1 className="font-extrabold text-4xl font-extrabold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
             Build Your Ideal
             <span className="block text-brand-gradient">Development Stack</span>
           </h1>
@@ -18,7 +18,7 @@ export default function Banner() {
               href="#technologies"
               className="rounded-md bg-brand-gradient px-5 py-3 text-sm font-semibold text-white shadow-sm transition-opacity hover:opacity-90"
             >
-              
+
               Explore Technologies
             </a>
             <a
