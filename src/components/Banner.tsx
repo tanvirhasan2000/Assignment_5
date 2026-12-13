@@ -18,6 +18,7 @@ export default function Banner() {
               href="#technologies"
               className="rounded-md bg-brand-gradient px-5 py-3 text-sm font-semibold text-white shadow-sm transition-opacity hover:opacity-90"
             >
+              
               Explore Technologies
             </a>
             <a

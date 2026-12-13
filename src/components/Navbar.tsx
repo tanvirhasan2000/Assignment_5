@@ -35,7 +35,6 @@ export default function Navbar() {
         <div className="md:justify-self-start">
           <Logo collapseName />
         </div>
-
         <ul className="hidden items-center gap-8 md:flex">
           {links.map(({ label, href }) => (
             <li key={label}>
@@ -51,7 +50,6 @@ export default function Navbar() {
             </li>
           ))}
         </ul>
-
         <div className="flex items-center gap-2 justify-self-end sm:gap-4">
           <button
             type="button"
